@@ -1,0 +1,6 @@
+@CadidateApi_HostAddress = http://localhost:5090
+
+GET {{CadidateApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
